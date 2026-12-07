@@ -2,24 +2,20 @@
 
 @layer base {
   :root {
-    --font-display: 'Fraunces', Georgia, serif;
-    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono: 'IBM Plex Mono', monospace;
   }
 
-  body {
-    font-family: var(--font-sans);
-    background-color: #F8FAFC;
-    color: #0F172A;
-  }
-
-  h1, h2, h3, .font-display {
-    font-family: var(--font-display);
-    text-wrap: balance;
+  body, html, *, .font-serif, .font-sans, h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sans) !important;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
   }
 
   .font-mono, .tabular-nums {
-    font-family: var(--font-mono);
+    font-family: var(--font-mono) !important;
     font-variant-numeric: tabular-nums;
   }
 }
